@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Plant-Forager",
+    "slug": "Plant-Forager",
+    "version": "1.0.0",
+    "plugins": [
+      "expo-font"
+    ],
+    "orientation": "portrait",
+    "icon": "./assets/default/icon.png",
+    "scheme": "Plant-Forager",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/default/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/default/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "favicon": "./assets/default/favicon.png"
+    }
+  }
+}
